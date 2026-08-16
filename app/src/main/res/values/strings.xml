@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quote App</string>
+    <string name="header_title">Daily Inspiration</string>
+    <string name="header_subtitle">A new perspective, every tap</string>
+    <string name="new_quote">New Quote</string>
+    <string name="share">Share</string>
+    <string name="share_intent_title">Share quote via</string>
+</resources>
